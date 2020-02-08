@@ -1,7 +1,7 @@
 # RecipeUtils
 RecipeUtils提供了一些方便合成的方法
 
-需要`import scripts.grassUtils.RecipeUtils`导入。
+需要`import scripts.grassUtils.RecipeUtils;`导入。
 
 ## 方法列表
 ```zenscript
