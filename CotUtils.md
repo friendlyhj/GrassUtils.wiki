@@ -46,7 +46,7 @@ CotUtils.addRareItem("rare_item", true, 2); // 添加ID为rare_item的物品，�
 * 挖掘该方块所需的工具
 * 挖掘该方块所需挖掘等级
 
-```
+```zenscript
 CotUtils.addBlock("test_block", <blockmaterial:rock>, 2.5f, 40, <soundtype:stone>, 0, false, "pickaxe", 1);
 ```
 
