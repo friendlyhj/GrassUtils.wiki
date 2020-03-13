@@ -86,7 +86,7 @@ CotUtils.addCreativeTabAndNormalItem("cot", "cot_icon");
 
 ## 获取材料系统帮手
 
-使用`getMaterialSystemHelper`方法获取一个MaterialHelper对象。
+使用`getMaterialSystemHelper`方法获取一个MaterialSystemHelper对象。
 
 ```zenscript
 val system = CotUtils.getMaterialSystemHelper();
