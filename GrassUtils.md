@@ -1,8 +1,9 @@
 # GrassUtils
 
-GrassUtils有一些基本方法
+GrassUtils有一些基本方法。
 
 CrT脚本用 `import scripts.grassUtils.GrassUtils;` 导入。
+
 CoT脚本用 `import scripts.grassUtils.GrassUtilsCot as GrassUtils;` 导入。
 
 ## 打印已修改配方数量
