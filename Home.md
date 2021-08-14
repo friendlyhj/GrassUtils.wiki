@@ -1,6 +1,6 @@
 Welcome to the GrassUtils wiki!
 
-If you're using GrassUtils, none of your script priorities should be higher that 29997.
+If you're using GrassUtils, none of your script priorities should be higher than 29997.
 
 GrassUtils 能简化你一些魔改的步骤！
 
