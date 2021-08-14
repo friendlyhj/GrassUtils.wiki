@@ -3,7 +3,7 @@ MaterialSystemHelper 提供了一些便于使用 ContentTweaker 暴露的材料�
 
 需要安装 ContentTweaker 模组
 
-使用 MaterialSystemHelper 的脚本的头部应加上 #loader contenttweaker 指定脚本由CoT加载。
+使用 MaterialSystemHelper 的脚本的头部应加上 `#loader contenttweaker` 指定脚本由CoT加载。
 
 需要`import scripts.grassUtils.classes.MaterialSystemHelper;`导入。
 
