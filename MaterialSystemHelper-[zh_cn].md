@@ -51,7 +51,7 @@ getMaterial("grass");
 ```
 
 ### getAllMaterials
-获取所有已注册材料和对应注册名，返回 ``Material[string]`` 数组
+获取所有已注册材料和对应注册名，返回 ``Material[string]`` 数组。
 ```zenscript
 val allMaterialsAndNames as Material[string] = getAllMaterials();
 ```
