@@ -63,7 +63,7 @@ addMaterial("grass");
 ```
 
 ### addPart
-通过所给部件 ID 添加一种部件，返回 ``string`` 格式的部件 ID
+通过所给部件 ID 添加一种部件，返回 ``string`` 格式的部件 ID。
 ```zenscript
 addMaterial("root");
 ```
@@ -71,7 +71,7 @@ addMaterial("root");
 ### registerNormalPart
 注册一个普通部件，依次输入部件名称，部件类型和部件是否有覆盖层，返回 CoT 的 ``Part`` 类型。
 
-有关部件类型，详见 [ContentTweaker文档](https://docs。blamejared。com/1。12/en/Mods/ContentTweaker/Materials/Parts/Part/)。
+有关部件类型，详见 [ContentTweaker文档](https://docs.blamejared.com/1.12/en/Mods/ContentTweaker/Materials/Parts/Part/)。
 ```zenscript
 registerNormalPart("leaf", "shard", true);
 ```
