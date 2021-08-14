@@ -86,7 +86,7 @@ getPart("leaf");
 ```
 
 ### getAllParts
-获取所有已注册材料和对应注册名，返回 ``Part[string]`` 数组
+获取所有已注册材料和对应注册名，返回 ``Part[string]`` 数组。
 ```zenscript
 val allPartsAndNames as Part[string] = getAllParts();
 ```
