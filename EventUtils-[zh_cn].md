@@ -22,10 +22,7 @@ spawnItem(world as IWorld, item as IItemStack, pos as IBlockPos) as bool
 
 **只可在CrT脚本使用！**
 ```zenscript
-enablePlayerDataKeeper()
 defaultDataHandler(data as IData, player as IPlayer) as bool
 ```
-
-调用 `enablePlayerDataKeeper` 方法后将会启用玩家NBT继承器。在玩家重生后会保持其的NBT。
 
 `defaultDataHandle`方法可以把一个NBT数据写入玩家，并设定这个NBT的数据值。若玩家已经有这个NBT，则不会写入。会返回是否已经写入。输入的 `IData` 必须是 `DataMap`，且元素数量为1。建议在玩家登入事件中使用。
