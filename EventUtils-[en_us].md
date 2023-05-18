@@ -22,10 +22,7 @@ spawnItem(world as IWorld, item as IItemStack, pos as IBlockPos) as bool
 
 **Only available in CrT scripts!**
 ```zenscript
-enablePlayerDataKeeper()
 defaultDataHandler(data as IData, player as IPlayer) as bool
 ```
-
-Call `enablePlayerDataKeeper` method will enable the Player NBT Keeper, which will keep player's NBT data after they respawned.
 
 `defaultDataHandle` method could write a NBT data in a player, and set the value of this NBT data. If the player already has a same NBT data, then the method won't do anything. The input `IData` must be a `DataMap` with the element amount `1`, it's suggested to use in PlayerLogin Events. Returns a Boolean whether it was successfully written.
