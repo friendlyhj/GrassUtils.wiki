@@ -16,7 +16,7 @@ addRareItem(name as string, glow as bool, rarityLevel as int)
 addFluid(name as string, color as int, temperature as int, viscosity as int, density as int, luminosity as int, isLava as bool)
 addBlock(name as string, blockMaterial as BlockMaterial, hardness as float, resistance as float, blockSoundType as SoundType, lightValue as int, gravity as bool, toolClass as string, toolLevel as int)
 addCreativeTabAndNormalItem(creativeTabID as string, itemID as string)
-getMaterialSystemHelper() as MaterialSystemHelper
+getMaterialSystemHelper(id as string) as MaterialSystemHelper
 ```
 
 ## 添加物品
@@ -89,5 +89,5 @@ CotUtils.addCreativeTabAndNormalItem("cot", "cot_icon");
 使用`getMaterialSystemHelper`方法获取一个MaterialSystemHelper对象。
 
 ```zenscript
-val system = CotUtils.getMaterialSystemHelper();
+val system = CotUtils.getMaterialSystemHelper("foo");
 ```
