@@ -7,6 +7,8 @@ MaterialSystemHelper 提供了一些便于使用 ContentTweaker 暴露的材料�
 
 需要`import scripts.grassUtils.classes.MaterialSystemHelper;`导入。
 
+使用 `CotUtils.getMaterialSystemHelper` 方法获得一个 MaterialSystemHelper。[CotUtils](https://github.com/friendlyhj/GrassUtils/wiki/CotUtils-%5Bzh_cn%5D)
+
 ## 方法列表
 ```zenscript
 getLogID() as string
@@ -34,7 +36,7 @@ registerAllMaterialParts()
 ### registerMaterial
 注册一种材料，输入注册名和颜色两个参数，返回 CoT 的 ``Material`` 类型。
 ```zenscript
-registerMaterial("grass", 0X30FFDC); // 注册一个注册名为 grass，颜色为 0X30FFDC 的材料。
+registerMaterial("grass", 0x30FFDC); // 注册一个注册名为 grass，颜色为 0x30FFDC 的材料。
 ```
 
 ### hasMaterial
