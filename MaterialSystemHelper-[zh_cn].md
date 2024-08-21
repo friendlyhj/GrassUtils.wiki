@@ -65,7 +65,7 @@ addMaterial("grass");
 ### addPart
 通过所给部件 ID 添加一种部件，返回 ``string`` 格式的部件 ID。
 ```zenscript
-addMaterial("root");
+addPart("root");
 ```
 
 ### registerNormalPart
